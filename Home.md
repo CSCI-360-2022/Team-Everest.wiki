@@ -13,6 +13,9 @@ Visit [Domain Model](https://github.com/CSCI-360-2022/Team-Everest/wiki/Domain-M
 ## Supplemental Specs 
 Visit [Supplemental Specs](https://github.com/CSCI-360-2022/Team-Everest/wiki/Supplemental-Specs)
 
+## Glossary
+Visit [Glossary]()
+
 
 
 
