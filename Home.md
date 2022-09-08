@@ -10,6 +10,9 @@ Visit [Use Cases](https://github.com/CSCI-360-2022/Team-Everest/wiki/USE-CASES)
 ## Domain Model
 Visit [Domain Model](https://github.com/CSCI-360-2022/Team-Everest/wiki/Domain-Model)
 
+## Supplemental Specs 
+Visit [Supplemental Specs] ()
+
 
 
 
