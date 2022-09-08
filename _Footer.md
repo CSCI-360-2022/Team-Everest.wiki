@@ -1,11 +1,6 @@
-## VISION: 
+## VISION
 
-Team Everest's vision is to develop new technologies with a Human Centered Design approach to 
-
-
-
-
-
+Team Everest's vision is to develop new technologies using a Human Centered Design and Agile methodology approach working on a for CSCI 360.
 
 UC1: login
 Main Success Scenario: the user enters the correct login credentials.
