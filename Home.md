@@ -5,7 +5,7 @@
 Team Everest's vision is to develop new technologies using a Human Centered Design and Agile methodology to develop projects for CSCI 360.
 
 ## USE CASES
-visit https://github.com/CSCI-360-2022/Team-Everest/wiki/USE-CASES
+visit [Use Cases](https://github.com/CSCI-360-2022/Team-Everest/wiki/USE-CASES)
 
 
 
