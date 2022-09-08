@@ -7,6 +7,9 @@ Team Everest's vision is to develop a website for the College of Charleston. Thi
 ## USE CASES
 Visit [Use Cases](https://github.com/CSCI-360-2022/Team-Everest/wiki/USE-CASES)
 
+## Domain Model
+visit [Domain Model]
+
 
 
 
