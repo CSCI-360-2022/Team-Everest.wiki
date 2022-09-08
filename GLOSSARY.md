@@ -1,4 +1,1 @@
-# GLOSSARY
-
-
-...
+## GLOSSARY
