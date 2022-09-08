@@ -15,6 +15,6 @@ main success scenario : the primary actor clicks on the search-bar and is able t
 alternate scenarios: 
 2.1 if actor tries to search a non-existing coming event, then the system should notified there are no result from their search.
 
-2.2 if pr
+2.2 
 
 
