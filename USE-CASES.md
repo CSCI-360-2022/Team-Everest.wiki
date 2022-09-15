@@ -6,6 +6,7 @@ Stakeholders and interests:
 * User logging in: wants a fast and secure login.
 * Developer: wants the user to have a unique login, and keep their information secure. 
 * College of Charleston: wants the login to be fast, secure, and simple to attract more users.  
+
 Preconditions: The user wants to create an account to purchase tickets from CofC.
 Success Guarantee: 
 
