@@ -3,7 +3,7 @@
 <body>
 <!--StartFragment-->
 
-Use Case Section | Comment
+Use Case Section | Login
 -- | --
 Use Case Name | Login
 Scope | Allow the user to make an account and login.
@@ -31,7 +31,7 @@ Miscellaneous | Will the college make users create accounts using a @g.cofc.edu 
 <body>
 <!--StartFragment-->
 
-Use Case Section | Comment
+Use Case Section | Ticket
 -- | --
 Use Case Name | Purchasing a Ticket
 Scope | A logged-in user purchases a ticket using the CofC ticketing system. 
