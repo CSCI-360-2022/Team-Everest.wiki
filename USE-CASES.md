@@ -1,12 +1,13 @@
 ## UC1: login
-Main Success Scenario: the user enters the correct login credentials.
-Precondition: user has account.  If precondition not met, then -> UC3.
-Alternate scenarios: 
-1.1: if the user enters correct username but wrong password, then user must be notified that the password is wrong.
-
-1.2: if the user enters invalid username, then user must be notified that the username is invalid and suggested into making an account.
-
-1.3: user forgot password, there should be a “forgot password” the user can press anytime, but if user fails to provide the correct password, then our system should remind the user to reset their password using other types of authentications.
+Scope: Allow the user to make an account and login
+Level: User goal
+Primary Actor: User trying to login
+Stakeholders and interests:
+* User logging in: wants a fast and secure login.
+* Developer: wants the user to have a unique login, and keep their information secure. 
+* College of Charleston: wants the login to be fast, secure, and simple to attract more users.  
+Preconditions: The user wants to create an account to purchase tickets from CofC.
+Success Guarantee: 
 
 
 ## UC2: ticket search
