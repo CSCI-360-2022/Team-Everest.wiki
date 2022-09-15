@@ -26,16 +26,16 @@ Miscellaneous | A decision needs to be made on whether or not a user should be a
 
 
 
-## UC2: ticket search
+## UC2: Purchasing Tickets
 <html>
 <body>
 <!--StartFragment-->
 
 Use Case Section | Comment
 -- | --
-Use Case Name | Purchasing A Ticket
-Scope | A logged-in user purchase a ticket on the system.
-Level | User-goal - the ability to purchase a ticket.
+Use Case Name | Purchasing a Ticket
+Scope | A logged-in user purchases a ticket using the CofC ticketing system. 
+Level | User-goal - the
 Primary Actor | A user wishing to purchase a ticket.
 Stakeholders and Interests | A person wishing to purchase a ticket from the system.
 Preconditions | A user must be logged-in.
