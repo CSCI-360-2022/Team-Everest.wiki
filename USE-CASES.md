@@ -13,6 +13,7 @@ User trying to login
 ### Preconditions: 
 The user wants to create an account to purchase tickets from CofC.
 ### Success Guarantee: 
+User account is created
 
 
 ## UC2: ticket search
