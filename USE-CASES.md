@@ -17,11 +17,14 @@ User account is created
 
 
 ## UC2: ticket search
-precondition: user has logged in. If precondition is not met, then -> UC1.
-main success scenario : the primary actor clicks on the search-bar and is able to view different events and add events to their cart.
-alternate scenarios: 
-2.1 if actor tries to search a non-existing coming event, then the system should notified there are no result from their search.
 
-2.2 
+## Use Case UC2: ticket search
+**Scope:** Ticket Application for COFC
+**Primary Actor**: Client
+**Stakeholders and Interests:**
+- Customer wants to easily find the event and buy a ticket with no effort.
+- Company: wants to post events with no bugs and the seat selection map to be accurate. 
+
+**Preconditions:** 
 
 
