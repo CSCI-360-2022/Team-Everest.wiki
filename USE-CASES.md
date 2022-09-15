@@ -17,15 +17,6 @@ User account is created
 
 
 ## UC2: ticket search
-
-## Use Case UC2: ticket search
-**Scope:** Ticket Application for COFC
-**Primary Actor**: Client
-**Stakeholders and Interests:**
-- Customer wants to easily find the event and buy a ticket with no effort.
-- Company: wants to post events with no bugs and the seat selection map to be accurate. 
-
-**Preconditions:** 
 <html>
 <body>
 <!--StartFragment-->
