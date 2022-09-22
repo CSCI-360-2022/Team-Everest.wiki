@@ -86,13 +86,15 @@ Miscellaneous | entry mistakes by the users when using the search bar
 
 Use Case Section | Text
 -- | --
-Scope | Allow the user to make an account and login.
-Level | User goal: The ability to login.
-Primary Actor | The user wishing to login/create an account.
-Stakeholders and Interests | A person wishing to use the CofC ticket system.
-Preconditions | The user must have a pre-existing account or create an account using a valid email and password.
-Success Guarantee | The user must successfully enter their current login credentials. The user must successfully create an account using a valid email and password.
-Main Success Scenario | The user will enter their email/username and enter the correct password then click login. The user will click create an account and enter their email and password then follow the login steps once their account is created.
+Scope | send an email receipt to users after their purchase.
+Level | User goal: The ability to receive their certification of purchase through their email. 
+Primary Actor | A ticket buyer.
+Secondary Actor | the user who posted the event. 
+Stakeholders and Interests | A user buying the ticket
+Preconditions | 1. The user must have a pre-existing account or create an account using a valid email and password.
+2. The user must select the "email receipt" during purchase. 
+Success Guarantee | The user must successfully receive an email confirmation of purchase in the mail inbox. 
+Main Success Scenario | 
 Extensions | If the wrong password or email is used, the user will not be granted to login. The application will prompt the user to try again or create an account.
 Special Requirements | The user must have an existing account or create an existing account. Once an account is created the user will receive confirmation via email.
 Technology and Data Variations List | The user will need a valid email to create an account.
