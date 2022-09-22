@@ -79,5 +79,13 @@ Miscellaneous | entry mistakes by the users when using the search bar
 </html>
 
 
+## UC4: Receipt I
+<html>
+<body>
+<!--StartFragment-->
 
+Use Case Section | Text
 
+<!--EndFragment-->
+</body>
+</html>
