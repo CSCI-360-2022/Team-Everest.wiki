@@ -72,7 +72,7 @@ Main Success Scenario | The user will enter a keyword into the search bar, the r
 Extensions | If no related events are available, the user will be notified of this.  (UI SHOULD STILL SHOW SOME AVAILABLE EVENTS)
 Special Requirements | 
 Technology and Data Variations List | The user will need a valid email to create an account. 
-Frequency of Occurrence | **very frequent** every time the users wish to look up or buy a ticket. 
+Frequency of Occurrence | **very frequent**, every time the users wish to look up or buy a ticket. 
 Miscellaneous | entry mistakes by the users when using the search bar
 <!--EndFragment-->
 </body>
