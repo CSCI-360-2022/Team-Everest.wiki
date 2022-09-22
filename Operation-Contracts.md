@@ -14,6 +14,18 @@ Cross References | Use Cases: purchasing a ticket
 Preconditions | User has logged in and found a ticket.
 Postconditions | The user will be prompted to purchase their ticket(s). Upon a successful purchase, the user will receive an email verification of the purchase. The ticket stock will be updated. The user will still be able to browse for more tickets. 
 
+Operation | searchTickets
+-- | --
+Cross References | Use Cases: search
+Preconditions | User is logged in and goes to the search for tickets section on the website. 
+Postconditions | The user will access the search bar to look for the tickets they desire. The user can also just browse the currently available tickets. If there are no tickets from the search provided, the website will notify the user. If they find their tickets they can move on to the purchaseTicket operation. 
+
+Operation | sendReceipt
+-- | --
+Cross References | Use Cases: receipt 
+Preconditions | User has successfully purchased tickets 
+Postconditions | After purchasing tickets the user will be sent an email verifying the purchase. This email will be sent to the address associated with their account. The email contents will include proof of purchase, and possibly a pdf or scannable ticket. 
+
 <!--EndFragment-->
 </body>
 </html>
