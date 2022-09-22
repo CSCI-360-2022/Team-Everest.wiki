@@ -79,7 +79,7 @@ Miscellaneous | entry mistakes by the users when using the search bar
 </html>
 
 
-## UC4: Receipt I
+## UC4: Receipt 
 <html>
 <body>
 <!--StartFragment-->
