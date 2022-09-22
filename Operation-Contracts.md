@@ -6,8 +6,7 @@ Operation | login(id : int)
 -- | --
 Cross References | Use Cases: login
 Preconditions | User has created an account
-Postconditions | - If the correct credentials are entered, the user will be taken to the homepage.
-- if the incorrect credentials are entered, the user will be notified and prompted to login again.
+Postconditions | - If the correct credentials are entered, the user will be taken to the homepage. - if the incorrect credentials are entered, the user will be notified and prompted to login again.
 
 <!--EndFragment-->
 </body>
