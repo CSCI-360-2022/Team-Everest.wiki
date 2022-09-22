@@ -61,7 +61,19 @@ Miscellaneous | The developers are debating the idea of adding alternate payment
 
 Use Case Section | Text
 -- | --
-
+Use Case Name | Login
+Scope | Allow the user to make an account and login.
+Level | User goal: The ability to login.
+Primary Actor | The user wishing to login/create an account.
+Stakeholders and Interests | A person wishing to use the CofC ticket system.
+Preconditions | The user must have a pre-existing account or create an account using a valid email and password.
+Success Guarantee | The user must successfully enter their current login credentials. The user must successfully create an account using a valid email and password. 
+Main Success Scenario | The user will enter their email/username and enter the correct password then click login. The user will click create an account and enter their email and password then follow the login steps once their account is created. 
+Extensions | If the wrong password or email is used, the user will not be granted to login. The application will prompt the user to try again or create an account. 
+Special Requirements | The user must have an existing account or create an existing account. Once an account is created the user will receive confirmation via email. 
+Technology and Data Variations List | The user will need a valid email to create an account. 
+Frequency of Occurrence | Every time the user wishes to use their account to purchase tickets. 
+Miscellaneous | Will the college make users create accounts using a @g.cofc.edu email??
 <!--EndFragment-->
 </body>
 </html>
