@@ -12,7 +12,7 @@ Operation | purchaseTicket
 -- | --
 Cross References | Use Cases: purchasing a ticket 
 Preconditions | User has logged in and found a ticket.
-Postconditions | 
+Postconditions | The user will be prompted to purchase their ticket(s). Upon a successful purchase, the user will receive an email verification of the purchase. The ticket stock will be updated. The user will still be able to browse for more tickets. 
 
 <!--EndFragment-->
 </body>
