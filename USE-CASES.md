@@ -51,3 +51,21 @@ Miscellaneous | The developers are debating the idea of adding alternate payment
 </body>
 </html>
 
+
+
+
+## UC3: Ticket Search
+<html>
+<body>
+<!--StartFragment-->
+
+Use Case Section | Text
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+
+
