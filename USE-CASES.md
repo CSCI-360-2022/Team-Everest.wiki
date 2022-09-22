@@ -26,7 +26,7 @@ Miscellaneous | Will the college make users create accounts using a @g.cofc.edu 
 
 
 
-## UC2: Purchasing Tickets
+## UC2: Purchase
 <html>
 <body>
 <!--StartFragment-->
