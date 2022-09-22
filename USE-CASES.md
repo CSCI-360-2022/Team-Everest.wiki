@@ -91,7 +91,7 @@ Level | User goal: The ability to receive their certification of purchase throug
 Primary Actor | A ticket buyer.
 Secondary Actor | the user who posted the event. 
 Stakeholders and Interests | A user buying the ticket
-Preconditions | The user must have a pre-existing account or create an account using a valid email and password. The user must select the "email receipt" during purchase. 
+Preconditions | The primary actor must have a pre-existing account or create an account using a valid email and password. The primary actor must select the "email receipt" during purchase. 
 Success Guarantee | The user must successfully receive an email confirmation of purchase in the mail inbox. 
 Main Success Scenario | 
 Extensions | If the wrong password or email is used, the user will not be granted to login. The application will prompt the user to try again or create an account.
