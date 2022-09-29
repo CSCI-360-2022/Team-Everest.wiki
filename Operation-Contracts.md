@@ -16,7 +16,8 @@ Operation | purchaseTicket
 Operation | purchaseTicket(userID: int, ticketID: int, cardInfo: ??)
 Cross References | Use Cases: purchasing a ticket 
 Preconditions | User has logged in and found a ticket. The user sends a request to purchase a ticket to the server. 
-Postconditions |  *  event.availableTickets() were decreased by 1*  userID.emailReceit() was sent to the user 
+Postconditions | - eventID.availableTickets() was decremented by 1- userID.account.purchaseID() sent an email to the user
+-- | --
 
 # Operation searchTickets
 Operation | searchTickets
