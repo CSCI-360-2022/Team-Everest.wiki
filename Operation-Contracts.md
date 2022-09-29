@@ -17,21 +17,22 @@ Operation | purchaseTicket(userID: int, ticketID: int, cardInfo: ??)
 Cross References | Use Cases: purchasing a ticket 
 Preconditions | User has logged in and found a ticket. The user sends a request to purchase a ticket to the server. 
 Postconditions | - eventID.availableTickets() was decremented by 1- userID.account.purchaseID() sent an email to the user
--- | --
 
 # Operation searchTickets
 Operation | searchTickets
 -- | --
+Operation | searchFor(ticket: String)
 Cross References | Use Cases: search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
-Postconditions | The user will access the search bar to look for the tickets they desire. The user can also just browse the currently available tickets. If there are no tickets from the search provided, the website will notify the user. If they find their tickets they can move on to the purchaseTicket operation. 
+Postconditions | 1. Searches the database. 2. tickets.info() was displayed to the user. 
 
 # Operation sendReceipt
 Operation | sendReceipt
 -- | --
+Operation | sendReceipt(userId: int, ticketID: int)
 Cross References | Use Cases: receipt 
 Preconditions | User has successfully purchased tickets 
-Postconditions | After purchasing tickets the user will be sent an email verifying the purchase. This email will be sent to the address associated with their account. The email contents will include proof of purchase, and possibly a pdf or scannable ticket. 
+Postconditions | 1. userId is sent an email constructed using the ticketID 
 
 <!--EndFragment-->
 </body>
