@@ -1,6 +1,8 @@
 ## Revision History
 TP D1 due in class on September 15, 2022
+
 TP D2 due in class on September 22, 2022
+
 TP D3 & D4 due in class on September 29, 2022
 ## Definitions
 * Domain Model: In software engineering, a domain model is a conceptual model of the domain that incorporates both behavior and data.
