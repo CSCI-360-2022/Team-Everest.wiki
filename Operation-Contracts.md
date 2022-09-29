@@ -29,10 +29,10 @@ Postconditions | 1. Searches the database  2. tickets.info() was displayed to th
 # Operation sendReceipt
 Operation | sendReceipt
 -- | --
-Operation | sendReceipt(userId: int, ticketID: int)
+Operation | sendReceipt(userId: int, purchaseID: int)
 Cross References | Use Cases: receipt 
 Preconditions | User has successfully purchased tickets 
-Postconditions | 1. userId is sent an email constructed using the ticketID 
+Postconditions | 1. userId is sent an email constructed using the purchaseID 
 
 <!--EndFragment-->
 </body>
