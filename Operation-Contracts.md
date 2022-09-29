@@ -24,7 +24,7 @@ Operation | searchTickets
 Operation | searchFor(ticket: String)
 Cross References | Use Cases: search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
-Postconditions | 1. Searches the database.  2. tickets.info() was displayed to the user. 
+Postconditions | 1. Searches the database  2. tickets.info() was displayed to the user. 
 
 # Operation sendReceipt
 Operation | sendReceipt
