@@ -8,7 +8,7 @@ Operation | login
 Operation | login(userName: String, password: String)
 Cross References | Use Cases: login
 Preconditions | User has created an account
-Postconditions | A check through the database is performed. The user is successfully logged in or rejected. 
+Postconditions | 1. A check through the database is performed  2. The user is successfully logged in or rejected. 
 
 # Operation purchaseTicket 
 Operation | purchaseTicket
@@ -16,7 +16,7 @@ Operation | purchaseTicket
 Operation | purchaseTicket(userID: int, ticketID: int, cardInfo: ??)
 Cross References | Use Cases: purchasing a ticket 
 Preconditions | User has logged in and found a ticket. The user sends a request to purchase a ticket to the server. 
-Postconditions | - eventID.availableTickets() was decremented by 1- userID.account.purchaseID() sent an email to the user
+Postconditions | 1. eventID.availableTickets() was decremented by 1  2. userID.account.purchaseID() sent an email to the user
 
 # Operation searchTickets
 Operation | searchTickets
@@ -24,7 +24,7 @@ Operation | searchTickets
 Operation | searchFor(ticket: String)
 Cross References | Use Cases: search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
-Postconditions | 1. Searches the database. 2. tickets.info() was displayed to the user. 
+Postconditions | 1. Searches the database.  2. tickets.info() was displayed to the user. 
 
 # Operation sendReceipt
 Operation | sendReceipt
