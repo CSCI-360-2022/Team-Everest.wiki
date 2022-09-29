@@ -5,16 +5,18 @@
 # Operation login
 Operation | login
 -- | --
+Operation | login(userName: String, password: String)
 Cross References | Use Cases: login
 Preconditions | User has created an account
-Postconditions | * If the correct credentials are entered, the user will be taken to the homepage. * if the incorrect credentials are entered, the user will be notified and prompted to login again.
+Postconditions | A check through the database is performed. The user is successfully logged in or rejected. 
 
 # Operation purchaseTicket 
 Operation | purchaseTicket
 -- | --
+Operation | purchaseTicket(userID: int, ticketID: int, cardInfo: ??)
 Cross References | Use Cases: purchasing a ticket 
-Preconditions | User has logged in and found a ticket.
-Postconditions | The user will be prompted to purchase their ticket(s). Upon a successful purchase, the user will receive an email verification of the purchase. The ticket stock will be updated. The user will still be able to browse for more tickets. 
+Preconditions | User has logged in and found a ticket. The user sends a request to purchase a ticket to the server. 
+Postconditions |  * availableTickets were decreased by 1. * userID.emailReceit() was sent to the user. 
 
 # Operation searchTickets
 Operation | searchTickets
