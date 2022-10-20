@@ -1,3 +1,19 @@
+# Suggested Responsibilities
+<html>
+<body>
+<!--StartFragment-->
+
+Object | Responsibilities
+-- | --
+User | access users login and purchasing information. Purchase tickets/search events. 
+Events | Allows access to current events available. Generates tickets and keeps up with inventory.
+Receipt | Send the user an email with proof of purchase. 
+Ticket  | Ticket correlates to a specific event and helps connect the event and the receipt. 
+
+<!--EndFragment-->
+</body>
+</html>
+
 # System Objects
 ![](https://user-images.githubusercontent.com/89497253/193147807-28357621-d6d3-498e-b2a1-b706722d8672.jpg)
 ## Event  
