@@ -3,12 +3,12 @@
 <body>
 <!--StartFragment-->
 
-Object | Need to know | Responsibilities
+Object | Responsibilities
 -- | --
-User | userName(), userID, paymentInfo, and password | access users login and purchasing information. Purchase tickets/search events. 
-Events | | Allows access to current events available. Generates tickets and keeps up with inventory.
-Receipt | | Send the user an email with proof of purchase. 
-Ticket  | | Ticket correlates to a specific event and helps connect the event and the receipt. 
+User | access users login and purchasing information. Purchase tickets/search events. 
+Events | Allows access to current events available. Generates tickets and keeps up with inventory.
+Receipt | Send the user an email with proof of purchase. 
+Ticket  | Ticket correlates to a specific event and helps connect the event and the receipt. 
 
 <!--EndFragment-->
 </body>
