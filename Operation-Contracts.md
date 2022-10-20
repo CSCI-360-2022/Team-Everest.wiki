@@ -36,6 +36,7 @@ Postconditions | 1. userId is sent an email constructed using the purchaseID.
 
 
 #Operation removeTicket()
+-- | --
 Operation | removeTicket()
 Cross References | Misuse case: exiting during checkout.
 Preconditions | User has selected tickets and is on the checkout page.
