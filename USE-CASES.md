@@ -4,7 +4,7 @@
 <!--StartFragment-->
 
 Use Case Section | Text
--- | --
+------ | ------
 Use Case Name | Login
 Scope | Allow the user to make an account and login.
 Level | User goal: The ability to login.
