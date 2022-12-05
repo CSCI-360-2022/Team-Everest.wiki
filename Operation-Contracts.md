@@ -42,6 +42,12 @@ Cross References | Misuse case: exiting during checkout.
 Preconditions | User has selected tickets and is on the checkout page.
 PostCondition | the total cost has changed accordingly to the price of the removed item.
 
+
+# Operation addToCart
+Operation | addToCart()
+-- | --
+PreConditions | 
+postCondition |
 <!--EndFragment-->
 </body>
 </html>
