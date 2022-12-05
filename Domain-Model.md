@@ -1,3 +1,3 @@
 ## Domain Model
+<img width="993" alt="Screen Shot 2022-12-05 at 10 31 10" src="https://user-images.githubusercontent.com/89497253/205677093-ce36078d-ba32-4867-a47e-a8eb5ba7d28b.png">
 
-<img width="1440" alt="Screen Shot 2022-12-05 at 10 30 53" src="https://user-images.githubusercontent.com/89497253/205676978-cdac4d7d-d05b-456b-a3e7-feb4978904b8.png">
