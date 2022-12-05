@@ -100,6 +100,7 @@ Technology and Data Variations List | The user will need a valid email to create
 Frequency of Occurrence | Every time the user wishes to use their account to purchase tickets.
 Miscellaneous | Will the college make users create accounts using a @g.cofc.edu email??
 
+
 <!--EndFragment-->
 </body>
 </html>
