@@ -26,8 +26,8 @@ Cross References | Use Cases: Search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
 Postconditions | 
 
-# Operation sendReceipt
-Operation | sendReceipt
+# Operation displayReceipt()
+Operation | displayReceipt()
 -- | --
 Operation | sendReceipt(userId: int, purchaseID: int)
 Cross References | Use Cases: receipt 
@@ -49,8 +49,8 @@ PostCondition | the total cost has changed accordingly to the price of the remov
 # Operation addToCart
 Operation | addToCart()
 -- | --
-PreConditions | 
-postCondition |
+PreConditions |none 
+postCondition | an event item is added to the cart, and the quantitity variable now is _quantity_ += 1
 <!--EndFragment-->
 </body>
 </html>
