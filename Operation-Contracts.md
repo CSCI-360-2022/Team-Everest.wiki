@@ -26,10 +26,10 @@ Cross References | Use Cases: Search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
 Postconditions | 
 
-# Operation displayReceipt()
-Operation | displayReceipt()
+# Operation displayPurchase()
+Operation | displayPurchase()
 -- | --
-Operation | sendReceipt(userId: int, purchaseID: int)
+Operation | displayPurchase()
 Cross References | Use Cases: receipt 
 Preconditions | User has successfully purchased tickets.
 Postconditions | 1. userId is sent an email constructed using the purchaseID.
