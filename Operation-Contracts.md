@@ -49,8 +49,9 @@ PostCondition | the total cost has changed accordingly to the price of the remov
 # Operation addToCart
 Operation | addToCart()
 -- | --
-PreConditions |none 
-postCondition | an event item is added to the cart, and the quantitity variable now is _quantity_ += 1
+Cross References | Use case: Purchase a ticket
+PreConditions | the event item is not out of stock 
+postCondition | an event item is added to the cart, and the quantity variable now incremented by 1. 
 <!--EndFragment-->
 </body>
 </html>
