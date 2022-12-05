@@ -5,7 +5,7 @@
 # Operation login
 Operation | login
 -- | --
-Operation | login(userName: String, password: String)
+Operation | login(email: String, password: String)
 Cross References | Use Cases: login
 Preconditions | User has created an account
 Postconditions | 1. A check through the database is performed  2. The user is successfully logged in or rejected. 
@@ -21,10 +21,10 @@ Postconditions | 1. eventID.availableTickets() was decremented by 1  2. userID.a
 # Operation searchTickets
 Operation | searchTickets
 -- | --
-Operation | searchFor(ticket: String)
-Cross References | Use Cases: search
+Operation | search(props)
+Cross References | Use Cases: Search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
-Postconditions | 1. Searches the database  2. tickets.info() was displayed to the user. 
+Postconditions | 
 
 # Operation sendReceipt
 Operation | sendReceipt
@@ -35,12 +35,15 @@ Preconditions | User has successfully purchased tickets.
 Postconditions | 1. userId is sent an email constructed using the purchaseID.
 
 
-# Operation removeTicket()
-Operation | removeTicket()
+# Operation delete()
+Operation | delete()
 -- | --
 Cross References | Misuse case: exiting during checkout.
 Preconditions | User has selected tickets and is on the checkout page.
-PostCondition | the total cost has changed accordingly to the price of the removed item.
+PostCondition | the total cost has changed accordingly to the price of the removed item. the following functions are executed product.remove(), db.disconnect()
+
+
+
 
 
 # Operation addToCart
