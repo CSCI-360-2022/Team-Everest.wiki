@@ -32,7 +32,7 @@ Operation | displayPurchase()
 Operation | displayPurchase()
 Cross References | Use Cases: receipt 
 Preconditions | User has successfully purchased tickets.
-Postconditions | 1. userId is sent an email constructed using the purchaseID.
+Postconditions | The shopping cart is cleared  - cart. cleared(), and the user is notified of a successful purchase. 
 
 
 # Operation delete()
