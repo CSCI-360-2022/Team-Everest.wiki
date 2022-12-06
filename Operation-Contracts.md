@@ -24,7 +24,7 @@ Operation | searchTickets
 Operation | search(props)
 Cross References | Use Cases: Search
 Preconditions | User is logged in and goes to the search for tickets section on the website. 
-Postconditions | 
+Postconditions | search page is updated after event.Find() returns matched items. 
 
 # Operation displayPurchase()
 Operation | displayPurchase()
