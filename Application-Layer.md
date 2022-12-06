@@ -31,6 +31,6 @@ The Account object will contain attributes:
 *  username, password, ticketId(s).
 The Login() function will allow the user to input their username and password in order to authenticate themselves and access the system.
 
-## Ticket
+## Order
 The ticket object will contain  the attributes:
 * quantity, 
