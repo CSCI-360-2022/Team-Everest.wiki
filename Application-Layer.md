@@ -7,8 +7,7 @@ Object | Responsibilities
 -- | --
 User | access users login and purchasing information. Purchase tickets/search events. 
 Events | Allows access to current events available. Generates tickets and keeps up with inventory.
-Receipt | Send the user an email with proof of purchase. 
-Ticket  | Ticket correlates to a specific event and helps connect the event and the receipt. 
+Receipt/order | stores and handles the current event seats/items the users want to buy.Correlates to a specific event and helps connect the event and the receipt.
 
 <!--EndFragment-->
 </body>
@@ -34,4 +33,4 @@ The Login() function will allow the user to input their username and password in
 
 ## Ticket
 The ticket object will contain  the attributes:
-* quantity, ticketID, and eventID.
+* quantity, 
