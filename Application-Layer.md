@@ -15,7 +15,12 @@ Ticket  | Ticket correlates to a specific event and helps connect the event and 
 </html>
 
 # System Objects
-![](https://user-images.githubusercontent.com/89497253/193147807-28357621-d6d3-498e-b2a1-b706722d8672.jpg)
+
+
+![UML CLASS DIAGRAM drawio](https://user-images.githubusercontent.com/89497253/205966849-bab334de-b3c8-4eaf-9d83-b69f752c5be1.png)
+
+
+
 ## Event  
 This object will contain the attributes:
 *  name, date, and EventID, availability
